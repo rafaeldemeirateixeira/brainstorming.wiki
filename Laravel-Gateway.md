@@ -20,9 +20,17 @@ Todas as informações que se refere as configurações do sistema, tais como, c
 #### 3 - Gerenciamento de rotas
 Possibilitar a integração de múltiplas aplicações, desde que atendidas as necessidades do item de número 4. No cenário futuro de médio prazo onde duas versões do sistema(v1 e v2) coexistirão de forma transparente tem-se a necessidade parametrizar o recuso por cliente, tendo em vista que a mudança de versão será opcional em alguns casos.
 
-Em curto prazo existe a necessidade do desenvolvimento de uma integração para que se permita a mudança parcial da v1 para a v2, como resultado disso, o cliente navegará de forma transparente entre as duas versões do sistema, até que o processo de desenvolvimento da versão 2 alcance sua plenitude em depara com a versão 1.
+Em curto prazo existe a necessidade do desenvolvimento de uma integração que permita a mudança parcial da v1 para a v2, como resultado disso, o cliente navegará de forma transparente entre as duas versões do sistema, até que o processo de desenvolvimento da v 2 alcance sua plenitude em depara com a v1.
 
 #### 4 - Autenticação dos clientes
+Possibilitar a autenticação única entre os sistemas
+
 #### 5 - Migrações da base de dados
+Gerenciamento das alterações da estrutura da base de dados.
+
 #### 6 - Jobs
-####
+Rotinas e processo que serão executados em background.
+
+Nesse contexto existe algumas particularidades inerentes a linguagem PHP que não é capaz de realizar processamento paralelo e/ou multithreading, sendo necessária a aplicação do gerenciamento da fila de processos para que não ocorra gargalos de execução, gerando demora por empilhamento de processos.
+
+Uma solução para isso é a implementação de serviços para resolverem as demandas que exigem maior poder de processamento computacional e o desacoplamento da aplicação principal. Com isso torna-se possível a conteinerização do serviço para processamento paralelo. Esse modelo também resolve a limitação do processamento de filas dos jobs.
