@@ -24,7 +24,7 @@ Em curto prazo existe a necessidade do desenvolvimento de uma integração que p
 Possibilitar a autenticação única entre os sistemas
 
 ### 5 - Migrações da base de dados
-Gerenciamento das alterações da estrutura da base de dados.
+Gerenciamento das alterações da estrutura da base de dados. É necessário garantir a integridade da estrutura e dados sistêmicos entre as múltiplas bases de dados.
 
 ### 6 - Jobs
 Rotinas e processo que serão executados em background.
