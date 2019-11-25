@@ -18,7 +18,8 @@ Todas as informações que se refere as configurações do sistema, tais como, c
 * Dados de SMTP;
 
 #### 3 - Gerenciamento de rotas
-Possibilitar a integração de múltiplas aplicações, desde que atendidas as necessidades do item de número 4. No cenário futuro de médio prazo onde duas versões do sistema(v1 e v2) coexistirão de forma transparente tem-se a necessidade parametrizar o recuso por cliente, tendo em vista que a mudança de versão será opcional em alguns casos. 
+Possibilitar a integração de múltiplas aplicações, desde que atendidas as necessidades do item de número 4. No cenário futuro de médio prazo onde duas versões do sistema(v1 e v2) coexistirão de forma transparente tem-se a necessidade parametrizar o recuso por cliente, tendo em vista que a mudança de versão será opcional em alguns casos.
+
 Em curto prazo existe a necessidade do desenvolvimento de uma integração para que se permita a mudança parcial da v1 para a v2, como resultado disso, o cliente navegará de forma transparente entre as duas versões do sistema, até que o processo de desenvolvimento da versão 2 alcance sua plenitude em depara com a versão 1.
 
 #### 4 - Autenticação dos clientes
