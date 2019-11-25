@@ -8,7 +8,7 @@ Seguir o modelo de aplicação com multi bases de dados. Penso que em casos de d
 * Cadastro de usuários;
 * Dados de autenticação e perfis de acesso;
 * Parametrizações do ambiente do cliente;
-* Avalizar dentro das regras do proseleta quais dados podem ser unificados;
+* Avalizar dentro das regras do sistema quais dados podem ser unificados;
 
 #### 2 - Configurações dos clientes:
 Todas as informações que se refere as configurações do sistema, tais como, conexão com a base de dados, parametrizações do sistema dentro das regras do negócio e informações cadastrais básicas.
